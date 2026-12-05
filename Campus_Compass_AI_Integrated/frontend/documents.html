@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Compass - Documents</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>🎓 Campus Compass</h2>
+    <span id="backendStatus" class="system-status">● Checking system…</span>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="chat.html">Ask Questions</a>
+        <a href="documents.html">Documents</a>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome">
+        <h1>College Documents</h1>
+        <p>Upload college PDFs to build your knowledge base.</p>
+    </section>
+
+    <section class="panel">
+        <h3>📁 Upload College Documents</h3>
+
+        <p>Select a PDF document from your computer. Text-based PDFs up to 20 MB are supported.</p>
+
+        <br>
+
+        <input
+            type="file"
+            id="pdfUpload"
+            accept=".pdf,application/pdf"
+        >
+
+        <br><br>
+
+        <button id="uploadButton">Upload PDF</button>
+
+        <p id="uploadStatus"></p>
+    </section>
+
+    <br>
+
+    <section class="panel">
+        <h3>📚 Uploaded Documents</h3>
+
+        <div class="upload-hint">🔒 Your PDFs are stored locally by the backend and indexed for campus-only search.</div>
+        <div id="documentList">
+            <p>No documents uploaded yet.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Campus Compass | College Knowledge Assistant</p>
+</footer>
+
+<script src="js/config.js"></script>
+    <script src="js/auth-ui.js"></script>
+<script src="js/documents.js"></script>
+
+</body>
+</html>

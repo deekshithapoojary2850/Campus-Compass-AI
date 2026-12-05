@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Compass - Ask Questions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>🎓 Campus Compass</h2>
+    <span id="backendStatus" class="system-status">● Checking system…</span>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="chat.html">Ask Questions</a>
+            <a href="documents.html">Documents</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <section class="welcome">
+            <h1>Ask Your Campus Questions</h1>
+            <p>Get answers from your uploaded college documents.</p>
+        </section>
+
+        <section class="panel">
+            <h2>💬 Campus Knowledge Assistant</h2>
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Ask something about your college..."
+            >
+
+            <button id="askButton">Ask Question</button>
+
+            <div class="suggestions">
+                <button type="button" onclick="setQuestion('What is the minimum attendance requirement?')">Attendance requirement</button>
+                <button type="button" onclick="setQuestion('What are the examination registration rules?')">Exam registration</button>
+                <button type="button" onclick="setQuestion('What documents are required for placement?')">Placement documents</button>
+            </div>
+            <div id="answerBox" aria-live="polite"><p class="muted">Your answers and page-level evidence will appear here.</p></div>
+        </section>
+        <section class="panel tips-panel"><h3>💡 Get better answers</h3><p>Upload relevant, text-based college PDFs first. Ask one clear question at a time. Campus Compass answers only when it finds supporting evidence in your uploaded documents.</p></section>
+        <section class="panel tips-panel"><h3>🕘 Recent questions</h3><div id="historyList"><p class="muted">Your recent questions will appear here.</p></div></section>
+    </main>
+
+    <footer>
+        <p>Campus Compass | College Knowledge Assistant</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/auth-ui.js"></script>
+    <script src="js/chat.js"></script>
+
+</body>
+</html>

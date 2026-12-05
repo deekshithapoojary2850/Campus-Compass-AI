@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Compass Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>🎓 Campus Compass</h2>
+    <span id="backendStatus" class="system-status">● Checking system…</span>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="chat.html">Ask Questions</a>
+        <a href="documents.html">Documents</a>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome">
+        <h1>Welcome to Campus Compass</h1>
+        <p>Your smart college knowledge assistant</p>
+        <p class="welcome-note">One place to explore campus information with answers grounded in your official documents.</p>
+    </section>
+
+    <!-- Dashboard Statistics -->
+
+    <section class="stats">
+
+        <div class="card orange">
+            <p>Total Documents</p>
+            <h2 id="documentCount">0</h2>
+            <small>Uploaded documents</small>
+        </div>
+
+        <div class="card cream">
+            <p>Questions Asked</p>
+            <h2 id="questionCount">0</h2>
+            <small>Student queries</small>
+        </div>
+
+        <div class="card green">
+            <p>Answers Found</p>
+            <h2 id="answerCount">0</h2>
+            <small>Backed by document evidence</small>
+        </div>
+
+    </section>
+
+    <!-- Knowledge Assistant -->
+
+    <section class="main-grid">
+
+        <div class="panel activity">
+
+            <h3>📊 Campus Knowledge Assistant</h3>
+
+            <p>Ask questions and find information from college documents.</p>
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Ask anything about your college..."
+            >
+
+            <button id="askButton" >
+                Ask Question
+            </button>
+
+            <div class="suggestions">
+
+                <button onclick="setQuestion('What are the attendance rules?')">
+                    Attendance Rules
+                </button>
+
+                <button onclick="setQuestion('What are the examination rules?')">
+                    Examination Rules
+                </button>
+
+                <button onclick="setQuestion('What is the college timetable?')">
+                    College Timetable
+                </button>
+
+            </div>
+
+            <div id="answerBox" aria-live="polite"></div>
+
+        </div>
+
+        <!-- Quick Access -->
+
+        <div class="panel quick-access">
+
+            <h3>Quick Access</h3>
+
+            <a href="chat.html">💬 Ask Questions</a>
+            <a href="documents.html">📚 View Documents</a>
+            <a href="documents.html">📤 Upload Documents</a>
+            <a href="chat.html">✨ Explore answers</a>
+
+        </div>
+
+    </section>
+
+    <!-- Dynamic Recent Documents and Answer Sources -->
+
+    <section class="bottom-grid">
+
+        <div class="panel">
+            <h3>📁 Recent Documents</h3>
+            <div id="recentDocuments">
+                <p>Loading documents...</p>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>🔍 Answer Sources</h3>
+            <div id="dashboardAnswerSources">
+                <p>Ask a question to see supporting sources here.</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Campus Compass | Your College Knowledge Assistant</p>
+</footer>
+
+<script src="js/config.js"></script>
+    <script src="js/auth-ui.js"></script>
+<script src="js/chat.js"></script>
+
+</body>
+</html>
